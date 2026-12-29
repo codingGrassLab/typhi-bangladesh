@@ -1,0 +1,10 @@
+drug	total	strict	minor	resistant	pct
+ciprofloxacin	2252	2175	0	2175	96.6
+sulfonamides	2252	920	2	922	40.9
+ampicillin	2252	823	0	823	36.5
+chloramphenicol	2252	769	1	770	34.2
+trimethoprim	2252	769	1	770	34.2
+tetracycline	2252	194	2	196	8.7
+azithromycin	2252	55	0	55	2.4
+ceftriaxone	2252	2	0	2	0.1
+carbapenem	2252	0	0	0	0.0

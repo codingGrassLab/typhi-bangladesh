@@ -1,0 +1,24 @@
+# Sequence data: 545 GiB of raw reads, and the per-sample tool output they
+# produce, are not distributed. Everything needed to recompute the published
+# numbers is in results/ -- see "What is in this repository" in the README.
+fastq/
+fastq_clean/
+ref/*.fna
+ref/*.fa
+ref/*.gbk
+ref/*.gb
+results/fastqc/
+results/fastp/
+results/snippy/
+results/kraken2/*.k2report
+results/mykrobe/*.json
+work/*
+!work/tgc/
+work/tgc/*
+!work/tgc/TGC_data.csv
+
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db

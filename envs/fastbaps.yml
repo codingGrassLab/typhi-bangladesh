@@ -1,0 +1,8 @@
+name: fastbaps
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - r-base=4.4.3
+  - r-fastbaps=1.0.8
+  - r-ape=5.8_1
