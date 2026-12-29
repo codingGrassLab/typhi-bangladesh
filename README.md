@@ -128,15 +128,6 @@ python scripts/validate.py
 
 Because the raw and cleaned read sets cannot coexist on one disk, `run_fastp.sh` releases each raw pair only after the cleaned pair has passed every check, and a single failed check stops the run.
 
-## Limitations
-
-- **The collection ends in 2019** and says nothing about subsequent years.
-- **Resistance is predicted, not measured.** No phenotypic susceptibility testing was performed.
-- **Sampling is uneven in time**, so year-on-year comparisons reflect sampling effort as much as epidemiology.
-- **Geography is country-level only**; the public metadata carries no sub-national location.
-- **Deep backbone relationships are weakly supported** and should not be read from this tree; the strongly supported clades should.
-- **fastbaps clusters are not genotypes.** The clustering complements the genotyping scheme rather than replacing it.
-
 ## Data sources and licence
 
 No new sequencing was performed. This analysis rests entirely on genomes and metadata made public by the originating laboratories and by the Global Typhoid Genomics Consortium.
