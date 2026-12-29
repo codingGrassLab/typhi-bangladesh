@@ -26,7 +26,7 @@ Per-drug counts are in [`results/summary/resistance_by_drug.tsv`](results/summar
 
 Bootstrap support is bimodal: 644 of 2,250 internal branches reach 95 - 100 %, while 1,146 fall below 50 %, as expected for a dense, recently expanded collection. Of 25 genotype groups with two or more isolates, **20 are separated by a single branch in both the IQ-TREE and the Gubbins tree**, and 623 of the 644 strongly supported branches (96.7 %) appear in both. fastbaps recovers ten clusters, seven of them a single genotype at 100 % purity. Details: [`results/summary/genotype_clades.tsv`](results/summary/genotype_clades.tsv), [`results/summary/fastbaps_composition.tsv`](results/summary/fastbaps_composition.tsv).
 
-[`results/microreact/`](results/microreact/) holds a rooted tree and a 2,253-row metadata table ready for upload to [Microreact](https://microreact.org/upload).
+The collection is browsable as an interactive tree, map and timeline at **[Microreact](https://microreact.org/project/ipsfDwq6kNCvuJWwgFNaBa-salmonella-typhi-in-bangladesh-2252-genomes-1984-2019)**, built from the rooted tree and 2,253-row metadata table in [`results/microreact/`](results/microreact/).
 
 ## Agreement with published figures
 
