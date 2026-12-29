@@ -12,10 +12,6 @@ THREADS="${THREADS:-8}"
 
 : "${GUBBINS:=run_gubbins.py}"
 
-last_tree() {
-    ls -1t "$RUN"/*/*iteration_*.tre 2>/dev/null | grep -v '\.rooted$' | head -1
-}
-
 [ -s "$ALN" ] || { echo "ERROR: missing $ALN" >&2; exit 1; }
 command -v "$GUBBINS" >/dev/null || { echo "ERROR: run_gubbins.py not on PATH; activate the phylo environment" >&2; exit 1; }
 if pgrep -f 'run_gubbins.py' > /dev/null; then
@@ -27,7 +23,6 @@ mkdir -p "$RUN" "$OUT" "$(dirname "$LOG")"
 
 exec > >(tee -a "$LOG") 2>&1
 
-resume=$(last_tree)
 need=$(( $(stat -c%s "$ALN") / 1048576 + 4096 ))
 free_ext4=$(df -Pm "$RUN" | awk 'NR==2 {print $4}')
 
@@ -38,8 +33,7 @@ if [ ! -s "$RUN/in.aln" ] || [ "$(stat -c%s "$RUN/in.aln")" != "$(stat -c%s "$AL
 fi
 
 cd "$RUN" || exit 1
-"$GUBBINS" --threads "$THREADS" --prefix out --no-cleanup \
-    ${resume:+--resume "$resume"} in.aln
+"$GUBBINS" --threads "$THREADS" --prefix out --no-cleanup in.aln
 rc=$?
 
 [ "$rc" -eq 0 ] || exit 1
