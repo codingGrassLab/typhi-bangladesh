@@ -15,7 +15,8 @@ Every result here is written by a script in [`scripts/`](scripts/) against a fix
 | GenoTyphi genotypes | 30, plus 4 isolates whose call names two genotypes |
 | Dominant genotype | 4.3.1.1 (H58 lineage I), 828 isolates, 36.8 % |
 | Bangladesh-specific clades recovered | 3.3.2.Bd1, 3.3.2.Bd2, 4.3.1.3.Bdq, each at 99 - 100 % support |
-| Core-genome SNPs | 5,190 sites, 7,865 retained after recombination removal |
+| Core-genome SNPs | 5,190 sites |
+| Recombination-filtered alignment | 7,865 polymorphic sites |
 | Ciprofloxacin resistance determinants | 2,175 of 2,252, 96.6 % |
 | Azithromycin resistance determinants | 55 of 2,252, 2.4 % |
 | Ceftriaxone resistance determinants | 2 of 2,252 |
